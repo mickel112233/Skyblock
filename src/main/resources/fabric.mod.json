@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "adminmod-minions",
+  "version": "${version}",
+  "name": "Admin Minions",
+  "description": "Hypixel-style minions for singleplayer and servers.",
+  "authors": ["Jules"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": { "main": ["com.adminmod.minions.AdminMinions"] },
+  "mixins": ["adminmod-minions.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.5", "minecraft": "~1.21.1", "fabric-api": "*", "polymer-core": "*" }
+}
