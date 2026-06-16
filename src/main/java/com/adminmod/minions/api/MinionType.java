@@ -2,8 +2,7 @@ package com.adminmod.minions.api;
 import net.minecraft.block.Blocks;
 import net.minecraft.item.Item;
 import net.minecraft.item.Items;
-import java.util.HashMap;
-import java.util.Map;
+import java.util.*;
 public class MinionType {
     public static final Map<String, MinionType> REGISTRY = new HashMap<>();
     private final String id; private final Item resource; private final MinionTask task;

@@ -6,6 +6,8 @@ import java.util.List;
 public interface MinionData {
     UUID getUuid(); String getType(); int getTier(); UUID getOwner();
     double getActionDelay(); int getStorageSize(); List<ItemStack> getInventory();
-    ItemStack getTool(); String getSkin();
-    void setTier(int tier); void setActionDelay(double delay); void setStorageSize(int size);
+    BlockPos getPos(); List<ItemStack> getUpgrades(); ItemStack getFuel();
+    long getResourcesCollected(); void setTier(int tier);
+    void setActionDelay(double delay); void setStorageSize(int size);
+    void addResourcesCollected(long amount);
 }
